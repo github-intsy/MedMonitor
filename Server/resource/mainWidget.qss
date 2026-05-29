@@ -1,0 +1,21 @@
+﻿QLabel#statusLabel
+{
+    max-width: 16px;
+    max-height: 16px;
+    min-width: 16px;
+    min-height: 16px;
+    background-color: rgb(160, 160, 160);
+    border-radius: 8px;
+    border: 0.5px solid black;
+}
+
+QLabel#statusLabel[status="disconnect"]
+{
+    background-color: rgb(160, 160, 160);
+}
+
+QLabel#statusLabel[status="connect"]
+{
+    background-color: rgb(90, 255, 86);
+}
+

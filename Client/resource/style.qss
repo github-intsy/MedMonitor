@@ -1,0 +1,41 @@
+QGroupBox
+{
+    border:1px solid #dcdcdc;
+}
+QLabel#serialStatus,
+QLabel#loginStatus,
+QLabel#alarmStatus
+{
+    max-width: 16px;
+    max-height: 16px;
+    min-width: 16px;
+    min-height: 16px;
+    border-radius: 8px;
+    border: 0.5px solid black;
+    background-color: rgb(160, 160, 160);
+}
+
+QLabel#serialStatus[status="disconnect"],
+QLabel#loginStatus[status="disconnect"],
+QLabel#alarmStatus[status="disconnect"]
+{
+    background-color: rgb(160, 160, 160);
+}
+
+QLabel#serialStatus[status="connect"],
+QLabel#loginStatus[status="connect"],
+QLabel#alarmStatus[status="connect"]
+{
+    background-color: rgb(90, 255, 86);
+}
+
+QLabel#temperatureNum,
+QLabel#oxygenNum
+{
+    font-size: 40px;
+}
+
+QLabel#alarmStatus[status="error"]
+{
+    background-color: red;
+}
